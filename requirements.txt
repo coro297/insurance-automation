@@ -3,3 +3,4 @@ PyYAML
 python-dotenv
 pymysql
 boto3
+requests
