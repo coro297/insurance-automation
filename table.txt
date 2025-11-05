@@ -1,0 +1,125 @@
+{
+    'id': "LEAD-ALSAGR-001",
+    'insurer': "methaq",
+    'status': "READY",
+    'note': "Methaq note",
+    'full_name': "Bobby Rajan",
+    'email': "qc@autotradetech.com"
+    'mobile': "0523781053",
+    'dob': "30/05/1986",
+    'gender': "male",
+    'nationality': "INDIA",
+    'nationality_code': "IND",
+    'address': "Al Karama, Dubai, UAE",
+    'city': "Dubai",
+    'po_box': "380006",
+    'emirates_id': "784-1986-2334656-0",
+    'emirates_id_expiry': "01/01/2028",
+    'license_number': "4288280",
+    'license_issue_date': "15/06/2022",
+    'license_expiry_date': "15/06/2029",
+    'license_issue_place': "",
+    'tcf_number': "20238362",
+    'policy_type': "Comprehensive",
+    'insurance_type': "Third Party",
+    'claim_free_years': "0-0",
+    'ncb': "",
+    'current_insurance_type': "",
+    'policy_start_date': "",
+    'dni_scheme': "(65S) Comprehensive Standard (For Vehicle Value Up To 250,000)",
+    'source': "Friend Referra",
+    'marital_status': "Married",
+    'remark': "",
+    'vehicle_make': "",
+    'vehicle_model': "",
+    'vehicle_year': "",
+    'chassis_no': "KMHCT41c5eu504012",
+    'engine_number': "Z322012",
+    'vehicle_colour': "BEIGE",
+    'vehicle_mileage':"15", 
+    'vehicle_usage': "PRIVATE",
+    'passenger_count': "",
+    'weight_empty': "1500",
+    'weight_full': "3500",
+    'registration_place': "Dubai",
+    'registration_issue_place': "",
+    'transaction_type': "New Vehicle Registration",
+    'registered_type': "",
+    'plate_source': "Dubai",
+    'plate_code': "Q",
+    'plate_number': "72115",
+    'first_reg_date': "25/09/2023",
+    'previous_policy_type': "Comprehensive",
+    'previous_policy_expiry': "23/10/2025",
+    'previous_policy_number': "",
+    'region': "GCC",
+    'emirates_city': "Dubai",
+    'po_box_location': "Dubai",
+    'driver_occupation': "Banks",
+    'created_at': "2025-10-13 13:19:22",
+    'updated_at': "2025-10-13 13:19:22"
+}
+
+
+
+{
+    'id': "LEAD-ALSAGR-001",
+    'insurer': "methaq",
+    'status': "READY",
+    'note': "Methaq note",
+    'full_name': "Bobby Rajan",    -   eid_front, driving_front, mulkiya_front
+    'email': "qc@autotradetech.com"
+    'mobile': "0523781053",     
+    'dob': "30/05/1986",        - eid_front, driving_front
+    'gender': "male",      - eid_front, 
+    'nationality': "INDIA",  -  mulkiya_front , driving_front, eid_front
+    'nationality_code': "IND",   
+    'address': "Al Karama, Dubai, UAE",
+    'city': "Dubai",
+    'po_box': "380006",    
+    'emirates_id': "784-1986-2334656-0",   - eid_front
+    'emirates_id_expiry': "01/01/2028",  -  eid_front
+    'license_number': "4288280",   -   driving_front
+    'license_issue_date': "15/06/2022",    - driving_front
+    'license_expiry_date': "15/06/2029",    - driving_front
+    'license_issue_place': "Dubai",           -driving_front
+    'tcf_number': "20238362",            -mulkiya_front  
+    'policy_type': "Comprehensive",
+    'insurance_type': "Third Party",     -mulkiya arbi front
+    'claim_free_years': "0-0",
+    'ncb': "",                            
+    'current_insurance_type': "",         -mulkiya arbi fronrt
+    'policy_start_date': "",
+    'dni_scheme': "(65S) Comprehensive Standard (For Vehicle Value Up To 250,000)",
+    'source': "Friend Referra",
+    'marital_status': "Married",         
+    'remark': "",
+    'vehicle_make': "",        -mulkiya_back
+    'vehicle_model': "",       -mulkiya_back
+    'vehicle_year': "",        -mulkiya_back
+    'chassis_no': "KMHCT41c5eu504012",         -mulkiya_back
+    'engine_number': "Z322012",       -mulkiya_back
+    'vehicle_colour': "BEIGE",        -doc_mulkiyaarbi back
+    'vehicle_mileage':"15",           -doc_mulkiyaarbi /passing paper
+    'vehicle_usage': "PRIVATE",       -doc_mulkiyaarbi front
+    'passenger_count': "",            -mulkiya_back
+    'weight_empty': "1500",           -mulkiya_back
+    'weight_full': "3500",
+    'registration_place': "Dubai",    -doc_mulkiyaarbi front    
+    'registration_issue_place': "",
+    'transaction_type': "New Vehicle Registration",
+    'registered_type': "",              -doc_mulkiyaarbi front
+    'plate_source': "Dubai",            -doc_mulkiyaarbi front(place of issue)
+    'plate_code': "Q",               -mulkiya_front
+    'plate_number': "72115",         -mulkiya_front
+    'first_reg_date': "25/09/2023",    -mulkiya_front
+    'previous_policy_type': "Comprehensive",
+    'previous_policy_expiry': "23/10/2025",    -mulkiya_front
+    'previous_policy_number': "",       -doc_mulkiyaarbi   front(policy number)
+    'region': "GCC",                    -mulkiya back if engine number present or not 
+    'emirates_city': "Dubai",
+    'po_box_location': "Dubai",
+    'driver_occupation': "Banks",              eid_back
+    'created_at': "2025-10-13 13:19:22",
+    'updated_at': "2025-10-13 13:19:22"
+}

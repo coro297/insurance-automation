@@ -1,0 +1,23 @@
+#chatbot json
+
+{
+    'insurer': "methaq",
+    'email': "qc@autotradetech.com"
+    'mobile': "0523781053",
+    'nationality_code': "IND",
+    'address': "Al Karama, Dubai, UAE",
+    'city': "Dubai",
+    'po_box': "380006",
+    'policy_type': "Comprehensive",
+    'claim_free_years': "0-0",
+    'ncb': "",
+    'policy_start_date': "",
+    'dni_scheme': "(65S) Comprehensive Standard (For Vehicle Value Up To 250,000)",
+    'source': "Friend Referra",
+    'marital_status': "Married",
+    'vehicle_mileage':"15", 
+    'registration_issue_place': "",
+    'transaction_type': "New Vehicle Registration",
+    'emirates_city': "Dubai",
+    'po_box_location': "Dubai",
+}

@@ -1,0 +1,67 @@
+1. Emirates ID Front (Emirates.jpg)
+json
+{
+  "full_name": "Bobby Rajan",
+  "dob": "30/05/1986",
+  "gender": "male",
+  "nationality": "INDIA",
+  "emirates_id": "784-1986-2334656-0",
+  "emirates_id_expiry": "13/12/2026"
+}
+
+
+
+2. Emirates ID Back (e_back.jpg)
+json
+{
+    'driver_occupation': "Banks",
+}
+
+
+3. UAE Driving License Front (Drivivng.jpg)
+json
+{
+  "license_number": "4288280",
+  "full_name": "Bobby Rajan Punnottu Abraham Rajan",
+  "nationality": "INDIA",
+  "dob": "30/05/1986",
+  "license_issue_date": "15/06/2022",
+  "license_expiry_date": "15/06/2029",
+  "license_issue_place": "Dubai"
+}
+
+
+5. Vehicle Registration Card Front (MulkiyaFront.jpg)
+json
+{
+  "plate_number": "72115",
+  "plate_code": "Q",
+  "registration_place": "Dubai",          //arbi
+  "full_name": "Bobby Rajan Punnottu Abraham Rajan",  
+  "nationality": "INDIA",
+  "previous_policy_expiry": "23/10/2025",
+  "first_reg_date": "25/09/2023",
+   "tcf_number": "20238362",
+   "insurance_type": "Third Party",      //arbi
+   "current_insurance_type": "",         //arbi
+   "vehicle_usage": "PRIVATE",           //arbi
+   "registered_type": "",                //arbi
+   "plate_source": "Dubai",              //arbi
+   "previous_policy_number": "17/2024/007277",        //arbi
+}
+
+
+6. Vehicle Registration Card Back (mulkiyaback.jpg)
+json
+{
+  "vehicle_make": "TOYOTA",
+  "vehicle_model": "YARIS",
+  "vehicle_year": "2016",
+  "chassis_no": "MHFBT9F36G6064545",
+  "engine_number": "Z322012",
+  "vehicle_colour": "White",       //arbi
+  "weight_empty": "1100",
+  "weight_full":"2100",
+  "passenger_count": "5",  
+  "region": "GCC", 
+}

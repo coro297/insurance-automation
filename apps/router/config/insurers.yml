@@ -1,0 +1,24 @@
+adamjee:
+  base_url: "https://mportaluae.adamjeeinsurance.com/"
+  headless: false
+  timeout_ms: 60000
+  slow_mo_ms: 50
+
+alsagr:
+  base_url: "https://portal.alsagrins.ae/Account/Login"
+  headless: false
+  timeout_ms: 60000
+  choose_plan_button_id: "btnProd_1000"
+  slow_mo_ms: 300
+  maximize_window: true
+
+methaq:
+  base_url: "https://portal.methaq.ae/auth/login"
+  headless: false
+  timeout_ms: 60000
+
+dni:
+  base_url: "https://portal.dni.ae/Web/sign-in"
+  headless: false
+  timeout_ms: 60000
+  default_dni_scheme: "(65S) Comprehensive Standard (For Vehicle Value Up To 250,000)"

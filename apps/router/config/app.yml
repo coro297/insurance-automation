@@ -1,0 +1,4 @@
+db_path: "database/automation.db"
+artifacts_root: "artifacts"
+poll_mode: "once"
+loop_sleep_ms: 3000

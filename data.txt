@@ -1,0 +1,229 @@
+Insurer-wise required fields (from your current bots)
+Adamjee (insurer_adamjee.py)
+
+Login/config: base_url, username, password
+
+Person: customer_type(Individual/Corporate), first_name, dob, email, mobile, nationality_code(e.g. IND), address, po_box, city
+
+IDs: emirates_id
+
+License/TCF: license_no, tcf_no, license_issue_date, license_expiry_date
+
+Vehicle: chassis_no, engine_no, body_color, weight_empty, weight_full
+
+Policy/Other: registration_place(e.g. Dubai), claim_free_years (e.g. “0-0”)
+
+AlSagr (insurer_alsagr.py)
+
+Login/config: (from .env) USER_NAME, USER_PASSWORD
+
+Person: insured_type, insured_name, insured_mobile, email, gender, address, po_box, nationality, emirates_city, dob_driver
+
+IDs: emirates_id, tcf_number
+
+License: license_number, license_issue_date, license_expiry_date
+
+Vehicle: vehicle_usage, chassis_no, engine_number, vehicle_colour, vehicle_mileage, region, first_reg_date
+
+Registration/Plate: transaction_type, plate_source, plate_code, plate_number, previous_policy_type, previous_policy_expiry, previous_policy_number(optional)
+
+Policy: policy_type
+
+Uploads (doc paths): mulkiya_front_path, mulkiya_back_path, emirates_id_path, driving_license_path
+
+DNI (insurer_dni.py)
+
+Login/config: base_url, username, password, dni_scheme
+
+Person: insured_name, insured_mobile, email, gender, dob_driver, nationality, driver_occupation
+
+IDs: emirates_id, eid_expiry, tcf_number, po_box, po_box_location
+
+License: license_number, license_issue_place, license_issue_date, license_expiry_date
+
+Vehicle: vehicle_usage, chassis_no, engine_number, vehicle_colour, passenger_count
+
+Registration/Plate: transaction_type, registration_issue_place, registered_type, plate_code, plate_number, first_reg_date
+
+Previous insurance: previous_policy_expiry
+
+Policy: policy_type, ncb (aka NCD), current_insurance_type
+
+Uploads: mulkiya_front_path, mulkiya_back_path, emirates_id_path, emirates_id_back_path, driving_license_path, driving_license_back_path
+
+Methaq (insurer_methaq.py)
+
+Login/config: base_url, username, password
+
+Person: full_name, dob(dd-mm-yyyy), gender, marital_status, mobile, email, source
+
+IDs: emirates_id, emirates_id_expiry, tcf_no
+
+License: license_no, license_issue_date, license_expiry_date
+
+Policy: insurance_type(Comprehensive/Third Party), claim_free_years(optional), policy_start_date
+
+Uploads: upload_emirates_id_front/back, upload_driving_license_front/back, upload_registration_front/back
+
+Unified leads table (canonical fields)
+A. Person & contact (mostly Chatbot)
+full_name (A/M/D; map Adamjee first_name here) — Chatbot, confirm via OCR if on EID
+
+gender (A? / AL / D / M) — OCR (EID/DL) or Chatbot fallback
+
+dob (A / AL: dob_driver / D: dob_driver / M) — OCR (EID/DL) or Chatbot fallback
+
+email (A / AL / D / M) — Chatbot
+
+mobile (A / AL: insured_mobile / D: insured_mobile / M) — Chatbot (normalize to local 0xxxxxxxxx)
+
+nationality (A: nationality_code or name / AL / D / M) — OCR (EID) or Chatbot
+
+address (A / AL) — Chatbot
+
+po_box (A / AL / D) — Chatbot
+
+emirates_city (AL) — Chatbot
+
+region (AL) — Chatbot
+
+driver_occupation (D) — Chatbot
+
+marital_status (M) — Chatbot
+
+source (M) — Chatbot (lead source)
+
+B. IDs & government (OCR first, Chatbot fallback)
+emirates_id (A / AL / D / M) — OCR(EID)
+
+emirates_id_expiry (D / M) — OCR(EID)
+
+tcf_number (A / AL / D) — OCR(Mulkiya/Traffic file) or Chatbot
+
+C. License (OCR first, Chatbot fallback)
+license_number (A / AL / D / M) — OCR(DL)
+
+license_issue_date (A / AL / D / M) — OCR(DL)
+
+license_expiry_date (A / AL / D / M) — OCR(DL)
+
+license_issue_place (D) — OCR(DL) or Chatbot
+
+D. Vehicle (OCR first, Chatbot fallback)
+chassis_no (A / AL / D) — OCR(Mulkiya)
+
+engine_number (A / AL / D) — OCR(Mulkiya)
+
+vehicle_colour (A / AL / D) — OCR(Mulkiya)
+
+vehicle_make (—) — OCR(Mulkiya) (not used yet but recommended)
+
+vehicle_model (—) — OCR(Mulkiya) (recommended)
+
+vehicle_year (—) — OCR(Mulkiya) (recommended)
+
+weight_empty (A) — OCR(Mulkiya) or Chatbot
+
+weight_full (A) — OCR(Mulkiya) or Chatbot
+
+vehicle_usage (AL / D) — OCR(Mulkiya) or Chatbot
+
+passenger_count (D) — OCR(Mulkiya) or Chatbot
+
+vehicle_mileage (AL) — Chatbot (self-report)
+
+E. Registration/plate (OCR first, Chatbot fallback)
+registration_place (A) — OCR(Mulkiya) or Chatbot
+
+registration_issue_place (D) — OCR(Mulkiya) or Chatbot
+
+first_reg_date (AL / D) — OCR(Mulkiya)
+
+transaction_type (AL / D) — Chatbot (e.g., New Vehicle Registration)
+
+registered_type (D) — OCR(Mulkiya) or Chatbot (PRIVATE/COMMERCIAL)
+
+plate_source (AL) — OCR(Mulkiya) or Chatbot
+
+plate_code (AL / D) — OCR(Mulkiya)
+
+plate_number (AL / D) — OCR(Mulkiya)
+
+F. Policy/quote inputs (Chatbot)
+insurance_type (M) — Comprehensive/Third Party
+
+policy_type (AL / D) — insurer-specific selector
+
+policy_start_date (M) — Chatbot
+
+claim_free_years (A / M) — Chatbot
+
+ncb / ncd (D) — Chatbot
+
+current_insurance_type (D) — Chatbot
+
+previous_policy_type (AL) — Chatbot (if known)
+
+previous_policy_expiry (AL / D) — Chatbot
+
+dni_scheme (D) — Chatbot (or default via config)
+
+G. Routing & meta (System)
+id (lead id), insurer (adamjee|alsagr|dni|methaq), status, note, created_at, updated_at
+
+Docs live in a separate table lead_documents:
+
+lead_id, doc_type ∈ {eid_front,eid_back,dl_front,dl_back,mulkiya_front,mulkiya_back,passing_paper}, path, mime(optional)
+
+What to give each team
+Chatbot team (ask user):
+
+full_name, email, mobile
+
+gender(if not on EID), dob(if not on EID)
+
+nationality(if not on EID), address, po_box, emirates_city(AL), region(AL)
+
+vehicle_usage(if not on Mulkiya), vehicle_mileage(AL), passenger_count(D)
+
+Policy inputs: insurance_type(M), policy_type(AL/D), policy_start_date(M), claim_free_years/ncb, current_insurance_type, previous_policy_type(AL), previous_policy_expiry(AL/D), dni_scheme(D)
+
+Registration choices if OCR can’t: transaction_type, plate_source(AL), registered_type(D)
+
+n8n/OCR team (extract from documents):
+
+From Emirates ID: full_name, emirates_id, gender, dob, emirates_id_expiry, nationality
+
+From Driving License: license_number, license_issue_date, license_expiry_date, license_issue_place, maybe name & dob for cross-check
+
+From Mulkiya/Registration card: chassis_no, engine_number, vehicle_colour, (recommended) vehicle_make, vehicle_model, vehicle_year, first_reg_date, plate_code, plate_number, registration_place/issue_place, registered_type, vehicle_usage, passenger_count, weight_empty, weight_full
+
+From Traffic file/Mulkiya: tcf_number
+
+Final unified schema (quick copy for DB)
+Table leads (key fields)
+
+id TEXT PRIMARY KEY,
+insurer TEXT, status TEXT, note TEXT,
+full_name TEXT, gender TEXT, dob TEXT, email TEXT, mobile TEXT,
+nationality TEXT, address TEXT, po_box TEXT, emirates_city TEXT, region TEXT,
+emirates_id TEXT, emirates_id_expiry TEXT, tcf_number TEXT,
+license_number TEXT, license_issue_date TEXT, license_expiry_date TEXT, license_issue_place TEXT,
+chassis_no TEXT, engine_number TEXT, vehicle_colour TEXT, vehicle_make TEXT, vehicle_model TEXT, vehicle_year TEXT,
+weight_empty TEXT, weight_full TEXT, vehicle_usage TEXT, passenger_count TEXT, vehicle_mileage TEXT,
+registration_place TEXT, registration_issue_place TEXT, first_reg_date TEXT,
+transaction_type TEXT, registered_type TEXT, plate_source TEXT, plate_code TEXT, plate_number TEXT,
+insurance_type TEXT, policy_type TEXT, policy_start_date TEXT,
+claim_free_years TEXT, ncb TEXT, current_insurance_type TEXT,
+previous_policy_type TEXT, previous_policy_expiry TEXT,
+dni_scheme TEXT,
+created_at TEXT DEFAULT CURRENT_TIMESTAMP, updated_at TEXT
+Table lead_documents
+
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+lead_id TEXT, doc_type TEXT, path TEXT, mime TEXT
+Table configs (per insurer)
+
+insurer TEXT PRIMARY KEY, base_url TEXT, username TEXT, password TEXT,
+headless INTEGER, timeout_ms INTEGER,
+default_dni_scheme TEXT, choose_plan_button_id TEXT

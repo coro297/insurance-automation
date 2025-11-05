@@ -1,0 +1,9 @@
+#system json
+{
+    'id': "LEAD-ALSAGR-001",
+    'status': "READY",
+    'note': "Methaq note",
+    'remark': "",
+    'created_at': "2025-10-13 13:19:22",
+    'updated_at': "2025-10-13 13:19:22"
+}
